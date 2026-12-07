@@ -12,7 +12,7 @@
 | Параметр | Значение |
 |---|---|
 | Платформа | Roblox Studio (Luau) |
-| Версия | **0.3.0** (см. [CHANGELOG.md](CHANGELOG.md)) |
+| Версия | **0.3.1** (см. [CHANGELOG.md](CHANGELOG.md)) |
 | Файл места | `HorrorKeyGame.rbxlx` — XML-формат Roblox |
 | Доп. файлы | `README.txt` (краткая памятка рядом с файлом места), `.gitignore` |
 
@@ -78,7 +78,7 @@ Workspace.House (Folder)
 ├── KeyCrate        → ProximityPrompt «Взять ключ»     + Script
 ├── ScreamTrigger   → Sound «ScreamSound»              + Script
 ├── Nightstand_Hall / Nightstand_Living / Nightstand_Kitchen
-│   ├── Battery (UnionOperation — бесплатная модель, Metal, 1.9×0.7×0.7)
+│   ├── Battery (UnionOperation — бесплатная модель, Metal, 1.1×0.4×0.4)
 │   ├── ProximityPrompt «Взять батарейку»
 │   └── Script
 ├── StartSpawn (SpawnLocation), StartPoint (точка телепорта)
