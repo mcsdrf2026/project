@@ -1,0 +1,9 @@
+# Roblox Studio служебные lock-файлы (создаются при открытии места)
+*.lock
+*.rbxlx.lock
+*.rbxl.lock
+
+# ОС
+Thumbs.db
+desktop.ini
+.DS_Store

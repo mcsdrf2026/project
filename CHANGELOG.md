@@ -1,0 +1,99 @@
+# CHANGELOG
+
+Все заметные изменения проекта **Horror Key Game**.
+Формат основан на [Keep a Changelog](https://keepachangelog.com/ru/1.1.0/),
+версии — [SemVer](https://semver.org/lang/ru/).
+Главный артефакт — `HorrorKeyGame.rbxlx` (все скрипты лежат внутри него).
+
+## Как ведётся журнал
+
+- Одна версия = один коммит и пуш в этот репозиторий.
+- Разделы внутри версии: `Added` / `Changed` / `Fixed` / `Removed` / **`Откаты`**.
+- `Откаты` — обязательный раздел, если что-то отменяли: что именно, почему и в каком скрипте.
+- Даты в формате `ГГГГ-ММ-ДД`.
+- Незакоммиченные правки копятся в `[Unreleased]`.
+
+---
+
+## [Unreleased]
+
+_(следующие правки пишем сюда, перед релизом переносим в новую версию)_
+
+---
+
+## [0.2.0] — 2026-12-07
+
+Тема: **батарейки + медленный разряд фонарика**.
+
+### Added
+
+- Три тумбочки (`Part` 3×3×3, Wood, `Anchored`):
+  - `Nightstand_Hall` — прихожая, позиция (−27, 1.5, 14);
+  - `Nightstand_Living` — гостиная, (26, 1.5, 3);
+  - `Nightstand_Kitchen` — кухня, (26, 1.5, −21).
+- Дочерняя деталь `Battery` в каждой тумбочке: `Part` 0.8×1.2×0.8, `Material = Neon`,
+  зелёная (0xFF3CFF78) — светится в темноте, служит маркером.
+- `ProximityPrompt` «Взять батарейку» (`ObjectText = Тумбочка`, `HoldDuration = 0.2`,
+  `MaxActivationDistance = 8`, `RequiresLineOfSight = false`).
+- Серверный `Script` в каждой тумбочке: константа `BATTERY_CHARGE = 40`, при активации
+  гасит батарейку (`Transparency = 1`, `CanCollide = false`), отключает prompt и шлёт
+  `events:FireClient(player, "Battery", BATTERY_CHARGE)`.
+- `FlashlightClient`: подписка на `GameEvents` — ветка `"Battery"` добавляет заряд
+  (`math.min(CHARGE_MAX, charge + value)`) и включает фонарик.
+- `HudClient`: ветка `"Battery"` → сообщение «Батарейка! Фонарик подзаряжен.».
+- Репозиторий: `README.md`, `CHANGELOG.md`, `.gitignore`.
+
+### Changed
+
+- `FlashlightClient`: `DRAIN_PER_TICK` **5 → 2** (заряд −2 % каждые 2 с вместо −5 %).
+  Полного заряда хватает **~100 с** вместо ~40 с; с тремя батарейками по +40 % — до ~220 с.
+- `FlashlightClient`: цикл разряда `while charge > 0 do` → `while true do` с условием
+  `if isOn and charge > 0` — теперь батарейка может «оживить» уже севший фонарик.
+- `FlashlightClient.updateLight()` сам формирует текст индикатора: при нуле
+  «Фонарик сел (ищи батарейку)».
+- `README.md` / `README.txt`: описаны батарейки, новые тайминги, обновлён чек-лист.
+
+### Откаты
+
+- **Отменено проектное решение 0.1.0 «перезарядки нет».** Причина: игрок мог остаться
+  в полной темноте и не пройти уровень. Затронуто: `StarterPlayerScripts.FlashlightClient`.
+- **Отменено «жёсткое» выключение света по окончании заряда** (`spot.Enabled = false`
+  в хвосте цикла + завершение цикла). Причина: после нуля свет не возвращался никогда.
+  Заменено на вычисление состояния света внутри `updateLight()`.
+
+### Fixed
+
+- Служебный файл блокировки Roblox Studio (`*.lock`) больше не попадает в git (`.gitignore`).
+
+---
+
+## [0.1.0] — 2026-12-07
+
+Тема: **базовая играбельная версия**.
+
+### Added
+
+- Место `HorrorKeyGame.rbxlx`, собранное с нуля в XML-формате Roblox (без Baseplate-шаблона).
+- `Lighting`: `ClockTime = 0`, `TimeOfDay = 00:00:00`, `Brightness = 0.5`,
+  `Ambient = (0,0,0)`, `OutdoorAmbient = (0,0,0)`, `FogEnd = 120`, `FogStart = 0`,
+  `GlobalShadows = true`.
+- Геометрия дома из `Part`: `Ground`, `Floor` (60×50), `Ceiling` (y = 12.5),
+  15 стен с проёмами (прихожая | коридор | гостиная + кухня), высота стен 12.
+- `ExitDoor` + `ProximityPrompt` «Открыть» + `Script` (проверка `HasKey`).
+- `KeyCrate` + `ProximityPrompt` «Взять ключ» + `Script` (`BoolValue HasKey` на `Player`).
+- `ScreamTrigger` (`Transparency = 1`, `CanCollide = false`) + `Sound «ScreamSound»`
+  (`rbxasset://sounds/uuhhh.mp3`, `PlaybackSpeed = 0.6`) + `Script`
+  (звук, красная вспышка, телепорт в `StartPoint`).
+- `StartSpawn` (`SpawnLocation`, прихожая) и `StartPoint` (точка телепорта).
+- 4 лампы (`Part` + `PointLight`: Brightness 0.7, Range 22, тёплый цвет).
+- `HudClient` (`LocalScript`, UI из кода, сообщения, красная вспышка).
+- `FlashlightClient` (`LocalScript`, `SpotLight` на камере, заряд, индикатор `%`).
+- `ReplicatedStorage.GameEvents` (`RemoteEvent`) — канал сообщений сервер → клиент.
+- Декор: `Sofa`, `KitchenCounter`.
+- `README.txt` — краткая памятка.
+
+### Notes
+
+- Проверки при сборке: XML парсится, 49 объектов, все `referent` уникальны, CDATA 5/5,
+  UTF-8 без BOM.
+- Скример сделан одноразовым осознанно: иначе коридор непроходим и кухня недостижима.
