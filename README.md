@@ -12,7 +12,7 @@
 | Параметр | Значение |
 |---|---|
 | Платформа | Roblox Studio (Luau) |
-| Версия | **0.3.1** (см. [CHANGELOG.md](CHANGELOG.md)) |
+| Версия | **0.3.2** (см. [CHANGELOG.md](CHANGELOG.md)) |
 | Файл места | `HorrorKeyGame.rbxlx` — XML-формат Roblox |
 | Доп. файлы | `README.txt` (краткая памятка рядом с файлом места), `.gitignore` |
 
