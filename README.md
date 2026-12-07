@@ -12,7 +12,7 @@
 | Параметр | Значение |
 |---|---|
 | Платформа | Roblox Studio (Luau) |
-| Версия | **0.4.0** (см. [CHANGELOG.md](CHANGELOG.md)) |
+| Версия | **0.5.0** (см. [CHANGELOG.md](CHANGELOG.md)) |
 | Файл места | `HorrorKeyGame.rbxlx` — XML-формат Roblox |
 | Доп. файлы | `README.txt` (краткая памятка рядом с файлом места), `.gitignore` |
 
@@ -69,9 +69,9 @@ CHANGELOG.md          — все изменения по версиям, вкл�
 ### Дерево инстансов
 
 ```
-Lighting                 TimeOfDay=14:00:00, Brightness=2,
-                         Ambient=(100,100,100), OutdoorAmbient=(130,130,130),
-                         FogEnd=1000, FogStart=100, FogColor=(200,200,200)
+Lighting                 TimeOfDay=22:30:00, Brightness=0.4,
+                         Ambient=(25,25,30), OutdoorAmbient=(15,15,20),
+                         FogEnd=70, FogStart=10, FogColor=(12,14,18)
 
 Workspace.House (Folder)
 ├── Ground, Floor, Ceiling, 15 × Wall_*      геометрия дома (Part, Concrete)
@@ -84,7 +84,8 @@ Workspace.House (Folder)
 │   └── Script
 ├── StartSpawn (SpawnLocation), StartPoint (точка телепорта)
 ├── Lamp_Hall / Lamp_Corridor / Lamp_Living / Lamp_Kitchen → PointLight
-└── Sofa, KitchenCounter                     декор
+└── Sofa, KitchenCounter, 24 × Prop_*         декор: мебель, посуда, лужи, шкаф, мишка
+    + Wall_Trap_A (тупик) + Prop_FakeDoor + 3 × Sign_* (SurfaceGui)
 
 Workspace.Trees                           6 деревьев (ствол Wood + крона Grass) — фон
 ReplicatedStorage.GameEvents                     RemoteEvent (канал сообщений)
@@ -111,7 +112,7 @@ ServerScriptService                              пустой: вся серве
 | Время работы фонарика | `FlashlightClient` → `CHARGE_MAX` / `DRAIN_PER_TICK` / `TICK_TIME` | 100 / **2** / 2 с → ~100 с |
 | Сила и угол света | `FlashlightClient` → `spot.Brightness` / `Range` / `Angle` | 3 / 45 / 60° |
 | Заряд от батарейки | `Nightstand_*` → `BATTERY_CHARGE` | **40 %** |
-| Атмосфера | `Lighting` | TimeOfDay 14:00, Brightness 2, Ambient (100,100,100), FogEnd 1000 |
+| Атмосфера | `Lighting` | TimeOfDay 22:30, Brightness 0.4, Ambient (25,25,30), FogEnd 70 |
 | Дистанция подсказок | все `ProximityPrompt.MaxActivationDistance` | 8 studs |
 
 ## Чек-лист теста
@@ -130,6 +131,7 @@ ServerScriptService                              пустой: вся серве
 ## Известные ограничения
 
 - **Звук скримера** — встроенный `rbxasset://sounds/uuhhh.mp3` (speed 0.6). Замена на Toolbox-звук: 4 шага в `README.txt`.
+- **3 звука пока пустые** (`Ambient_Wind` в SoundService, `FloorCreak` в `House.Floor`, `Whisper` в `Prop_FakeDoor`): вставь трек из Toolbox — Volume / RollOff / Looped уже настроены.
 - **Батарейка тратится и при полном заряде** (кап считается на клиенте) — так проще для базовой версии.
 - **Батарейка — тёмная металлическая модель** (в отличие от прежней Neon-детали не светится): в темноте её выдаёт подсказка «Взять батарейку».
 - **Фонарик локальный**: другие игроки его свет не видят.

@@ -21,6 +21,63 @@ _(следующие правки пишем сюда, перед релизом
 
 ---
 
+## [0.5.0] — 2026-12-07
+
+Тема: **атмосферный хоррор-дом (мягкий апгрейд текущего места, игровая логика сохранена)**.
+
+### Added — планировка, ловушка
+- `Wall_Trap_A` (1×12×12, X = −14, Z −25…−13) — узкий проход **4 studs** из прихожей в тупик.
+- `Prop_FakeDoor` (6×10×0.6, WoodPlanks) — фальшивая «выходная» дверь в тупике.
+- 3 надписи на стенах (`SurfaceGui` + `TextLabel`): «ОН ЗДЕСЬ», «ВЫХОД ЕСТЬ», «НЕ ОТКРЫВАЙ».
+
+### Added — детали (24 объекта)
+Коробки ×3, настенные часы, треснувшее зеркало, упавший стул (2 части), книги ×3,
+матрас, разбитая посуда ×4, трубы ×2, лужи ×2 (Glass, `Transparency = 0.35`),
+плюшевый мишка (2 части), шкаф с отъезжающей дверцей.
+
+### Added — звук (7 объектов)
+- `SoundService.Ambient_Wind` — фон, `Looped`, `Volume 0.25`.
+- `House.Floor → FloorCreak` (+ скрипт: случайный скрип каждые 8–25 с, `RollOff 4/40`).
+- `Prop_Puddle_1 → Water_Drip` (`rbxasset://sounds/impact_water.mp3`) + скрипт капель.
+- `Prop_FakeDoor → Whisper` (`Looped`, `Volume 0.35`, `RollOffMaxDistance 12`).
+- `Prop_Closet → ScareSound`, `Scare_Mirror → ScareSound` (`uuhhh.mp3`, speed 0.7 / 1.3).
+- `ServerScriptService → Ambient`: включает все зацикленные звуки + `AmbientReverb = Cave`.
+
+### Added — скримеры
+- `Scare_Mirror` — невидимый Part перед зеркалом в прихожей (`Touched`, один раз).
+- `Prop_ClosetDoor` — `ProximityPrompt` «Открыть»: дверца отъезжает, через 0.3 с — звук.
+- Старый `ScreamTrigger` в коридоре (телепорт в начало) сохранён.
+
+### Changed
+- `Lighting` → ночь: `TimeOfDay 22:30:00`, `Brightness 0.4`, `Ambient 25,25,30`,
+  `OutdoorAmbient 15,15,20`, `FogEnd 70`, `FogStart 10`, `FogColor 12,14,18`,
+  `ExposureCompensation −0.2`, `EnvironmentDiffuse/SpecularScale 0.2`.
+- Материалы: стены прихожей (`Wall_West*`, `Wall_Hall*`) → `WoodPlanks` (105,90,75),
+  остальные стены → `Concrete` (95,92,88), пол → `WoodPlanks` (85,70,55),
+  потолок → `Concrete` (70,68,65); земля затемнена (55,65,50), деревья тоже.
+- Лампы: `Material = Neon`, цвет 255,190,130; `PointLight` 0.8 / Range 14 / 255,196,140.
+- Добавлен красный акцент: `Lamp_Red_Kitchen` (Neon + `PointLight` 0.6/10/255,40,40).
+- Скрипт `Flicker` в `Lamp_Corridor` — мерцание с паузами.
+
+### Fixed
+- Формат звука: Studio хранит трек как `Content name="AudioContent"><uri>…</uri>`,
+  а не `SoundId/url`. Новые `Sound` переведены в правильный формат, иначе
+  остались бы пустыми (6 объектов сконвертировано).
+
+### Откаты
+- **Откачен «дневной свет» 0.4.0** (14:00 / Brightness 2 / Ambient 100 / FogEnd 1000) →
+  ночной хоррор. Причина: цель — психологический хоррор, а не «заброшенный день».
+- Точка возврата до 0.5.0: `%TEMP%\HorrorKeyGame_pre_horror_050.rbxlx`, коммит `25c7cdf`.
+- **Логика игры не менялась**: ключ, дверь, батарейки, фонарик, скример в коридоре,
+  HUD, `GameEvents` — как в 0.4.0.
+
+### Notes
+- `Ambient_Wind`, `FloorCreak`, `Whisper` созданы с **пустым** SoundId: вставь трек
+  из Toolbox (Audio → `wind ambience` / `floor creak` / `whisper`), объекты уже
+  настроены (Volume, RollOff, Looped) — менять ничего не нужно.
+
+---
+
 ## [0.4.0] — 2026-12-07
 
 Тема: **дневное освещение + материалы + фон (убираем «чёрные» объекты)**.

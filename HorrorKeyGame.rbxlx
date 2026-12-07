@@ -183,7 +183,7 @@
 					<bool name="CastShadow">true</bool>
 					<string name="CollisionGroup">Default</string>
 					<int name="CollisionGroupId">0</int>
-					<Color3uint8 name="Color3uint8">4284116560</Color3uint8>
+					<Color3uint8 name="Color3uint8">4281811250</Color3uint8>
 					<PhysicalProperties name="CustomPhysicalProperties">
 						<CustomPhysics>false</CustomPhysics>
 					</PhysicalProperties>
@@ -285,7 +285,7 @@
 					<bool name="CastShadow">true</bool>
 					<string name="CollisionGroup">Default</string>
 					<int name="CollisionGroupId">0</int>
-					<Color3uint8 name="Color3uint8">4284768090</Color3uint8>
+					<Color3uint8 name="Color3uint8">4283778615</Color3uint8>
 					<PhysicalProperties name="CustomPhysicalProperties">
 						<CustomPhysics>false</CustomPhysics>
 					</PhysicalProperties>
@@ -300,7 +300,7 @@
 					<token name="LeftSurfaceInput">0</token>
 					<bool name="Locked">false</bool>
 					<bool name="Massless">false</bool>
-					<token name="Material">816</token>
+					<token name="Material">528</token>
 					<string name="MaterialVariantSerialized"></string>
 					<CoordinateFrame name="PivotOffset">
 						<X>0</X>
@@ -1232,7 +1232,17 @@
 						<UniqueId name="UniqueId">1966a0cf307b7c290b2818df0000042c</UniqueId>
 					</Properties>
 				</Item>
-			</Item>
+			<Item class="Sound" referent="RBX93C86051103A4A0EBCC949B82FA1FEDC"><Properties><bool name="Looped">false</bool><string name="Name">FloorCreak</string><float name="PlaybackSpeed">0.85</float><float name="RollOffMaxDistance">40</float><float name="RollOffMinDistance">4</float><token name="RollOffMode">0</token><Content name="AudioContent"><uri></uri></Content><float name="Volume">0.5</float></Properties></Item><Item class="Script" referent="RBXC5DA68CFF1824E0FBE12A26A2DE88C65"><Properties><string name="Name">Creak</string><ProtectedString name="Source"><![CDATA[-- Script внутри House.Floor: случайные скрипы половиц
+local creak = script.Parent:WaitForChild("FloorCreak")
+
+while true do
+	task.wait(math.random(8, 25))
+	if creak.SoundId ~= "" then
+		creak.PlaybackSpeed = math.random(70, 100) / 100
+		creak.Volume = math.random(25, 55) / 100
+		creak:Play()
+	end
+end]]></ProtectedString></Properties></Item></Item>
 			<Item class="Part" referent="RBX6">
 				<Properties>
 					<token name="shape">1</token>
@@ -1267,7 +1277,7 @@
 					<bool name="CastShadow">true</bool>
 					<string name="CollisionGroup">Default</string>
 					<int name="CollisionGroupId">0</int>
-					<Color3uint8 name="Color3uint8">4283453003</Color3uint8>
+					<Color3uint8 name="Color3uint8">4282795073</Color3uint8>
 					<PhysicalProperties name="CustomPhysicalProperties">
 						<CustomPhysics>false</CustomPhysics>
 					</PhysicalProperties>
@@ -2029,7 +2039,7 @@
 					<bool name="CastShadow">true</bool>
 					<string name="CollisionGroup">Default</string>
 					<int name="CollisionGroupId">0</int>
-					<Color3uint8 name="Color3uint8">4284764230</Color3uint8>
+					<Color3uint8 name="Color3uint8">4285094475</Color3uint8>
 					<PhysicalProperties name="CustomPhysicalProperties">
 						<CustomPhysics>false</CustomPhysics>
 					</PhysicalProperties>
@@ -2044,7 +2054,7 @@
 					<token name="LeftSurfaceInput">0</token>
 					<bool name="Locked">false</bool>
 					<bool name="Massless">false</bool>
-					<token name="Material">816</token>
+					<token name="Material">528</token>
 					<string name="MaterialVariantSerialized"></string>
 					<CoordinateFrame name="PivotOffset">
 						<X>0</X>
@@ -2131,7 +2141,7 @@
 					<bool name="CastShadow">true</bool>
 					<string name="CollisionGroup">Default</string>
 					<int name="CollisionGroupId">0</int>
-					<Color3uint8 name="Color3uint8">4284764230</Color3uint8>
+					<Color3uint8 name="Color3uint8">4285094475</Color3uint8>
 					<PhysicalProperties name="CustomPhysicalProperties">
 						<CustomPhysics>false</CustomPhysics>
 					</PhysicalProperties>
@@ -2146,7 +2156,7 @@
 					<token name="LeftSurfaceInput">0</token>
 					<bool name="Locked">false</bool>
 					<bool name="Massless">false</bool>
-					<token name="Material">816</token>
+					<token name="Material">528</token>
 					<string name="MaterialVariantSerialized"></string>
 					<CoordinateFrame name="PivotOffset">
 						<X>0</X>
@@ -2233,7 +2243,7 @@
 					<bool name="CastShadow">true</bool>
 					<string name="CollisionGroup">Default</string>
 					<int name="CollisionGroupId">0</int>
-					<Color3uint8 name="Color3uint8">4284764230</Color3uint8>
+					<Color3uint8 name="Color3uint8">4285094475</Color3uint8>
 					<PhysicalProperties name="CustomPhysicalProperties">
 						<CustomPhysics>false</CustomPhysics>
 					</PhysicalProperties>
@@ -2248,7 +2258,7 @@
 					<token name="LeftSurfaceInput">0</token>
 					<bool name="Locked">false</bool>
 					<bool name="Massless">false</bool>
-					<token name="Material">816</token>
+					<token name="Material">528</token>
 					<string name="MaterialVariantSerialized"></string>
 					<CoordinateFrame name="PivotOffset">
 						<X>0</X>
@@ -2379,7 +2389,7 @@
 					<bool name="CastShadow">true</bool>
 					<string name="CollisionGroup">Default</string>
 					<int name="CollisionGroupId">0</int>
-					<Color3uint8 name="Color3uint8">4284764230</Color3uint8>
+					<Color3uint8 name="Color3uint8">4284439640</Color3uint8>
 					<PhysicalProperties name="CustomPhysicalProperties">
 						<CustomPhysics>false</CustomPhysics>
 					</PhysicalProperties>
@@ -2481,7 +2491,7 @@
 					<bool name="CastShadow">true</bool>
 					<string name="CollisionGroup">Default</string>
 					<int name="CollisionGroupId">0</int>
-					<Color3uint8 name="Color3uint8">4284764230</Color3uint8>
+					<Color3uint8 name="Color3uint8">4284439640</Color3uint8>
 					<PhysicalProperties name="CustomPhysicalProperties">
 						<CustomPhysics>false</CustomPhysics>
 					</PhysicalProperties>
@@ -2583,7 +2593,7 @@
 					<bool name="CastShadow">true</bool>
 					<string name="CollisionGroup">Default</string>
 					<int name="CollisionGroupId">0</int>
-					<Color3uint8 name="Color3uint8">4284764230</Color3uint8>
+					<Color3uint8 name="Color3uint8">4284439640</Color3uint8>
 					<PhysicalProperties name="CustomPhysicalProperties">
 						<CustomPhysics>false</CustomPhysics>
 					</PhysicalProperties>
@@ -2685,7 +2695,7 @@
 					<bool name="CastShadow">true</bool>
 					<string name="CollisionGroup">Default</string>
 					<int name="CollisionGroupId">0</int>
-					<Color3uint8 name="Color3uint8">4284764230</Color3uint8>
+					<Color3uint8 name="Color3uint8">4285094475</Color3uint8>
 					<PhysicalProperties name="CustomPhysicalProperties">
 						<CustomPhysics>false</CustomPhysics>
 					</PhysicalProperties>
@@ -2700,7 +2710,7 @@
 					<token name="LeftSurfaceInput">0</token>
 					<bool name="Locked">false</bool>
 					<bool name="Massless">false</bool>
-					<token name="Material">816</token>
+					<token name="Material">528</token>
 					<string name="MaterialVariantSerialized"></string>
 					<CoordinateFrame name="PivotOffset">
 						<X>0</X>
@@ -2787,7 +2797,7 @@
 					<bool name="CastShadow">true</bool>
 					<string name="CollisionGroup">Default</string>
 					<int name="CollisionGroupId">0</int>
-					<Color3uint8 name="Color3uint8">4284764230</Color3uint8>
+					<Color3uint8 name="Color3uint8">4285094475</Color3uint8>
 					<PhysicalProperties name="CustomPhysicalProperties">
 						<CustomPhysics>false</CustomPhysics>
 					</PhysicalProperties>
@@ -2802,7 +2812,7 @@
 					<token name="LeftSurfaceInput">0</token>
 					<bool name="Locked">false</bool>
 					<bool name="Massless">false</bool>
-					<token name="Material">816</token>
+					<token name="Material">528</token>
 					<string name="MaterialVariantSerialized"></string>
 					<CoordinateFrame name="PivotOffset">
 						<X>0</X>
@@ -2889,7 +2899,7 @@
 					<bool name="CastShadow">true</bool>
 					<string name="CollisionGroup">Default</string>
 					<int name="CollisionGroupId">0</int>
-					<Color3uint8 name="Color3uint8">4284764230</Color3uint8>
+					<Color3uint8 name="Color3uint8">4285094475</Color3uint8>
 					<PhysicalProperties name="CustomPhysicalProperties">
 						<CustomPhysics>false</CustomPhysics>
 					</PhysicalProperties>
@@ -2904,7 +2914,7 @@
 					<token name="LeftSurfaceInput">0</token>
 					<bool name="Locked">false</bool>
 					<bool name="Massless">false</bool>
-					<token name="Material">816</token>
+					<token name="Material">528</token>
 					<string name="MaterialVariantSerialized"></string>
 					<CoordinateFrame name="PivotOffset">
 						<X>0</X>
@@ -2991,7 +3001,7 @@
 					<bool name="CastShadow">true</bool>
 					<string name="CollisionGroup">Default</string>
 					<int name="CollisionGroupId">0</int>
-					<Color3uint8 name="Color3uint8">4284764230</Color3uint8>
+					<Color3uint8 name="Color3uint8">4284439640</Color3uint8>
 					<PhysicalProperties name="CustomPhysicalProperties">
 						<CustomPhysics>false</CustomPhysics>
 					</PhysicalProperties>
@@ -3093,7 +3103,7 @@
 					<bool name="CastShadow">true</bool>
 					<string name="CollisionGroup">Default</string>
 					<int name="CollisionGroupId">0</int>
-					<Color3uint8 name="Color3uint8">4284764230</Color3uint8>
+					<Color3uint8 name="Color3uint8">4284439640</Color3uint8>
 					<PhysicalProperties name="CustomPhysicalProperties">
 						<CustomPhysics>false</CustomPhysics>
 					</PhysicalProperties>
@@ -3195,7 +3205,7 @@
 					<bool name="CastShadow">true</bool>
 					<string name="CollisionGroup">Default</string>
 					<int name="CollisionGroupId">0</int>
-					<Color3uint8 name="Color3uint8">4284764230</Color3uint8>
+					<Color3uint8 name="Color3uint8">4284439640</Color3uint8>
 					<PhysicalProperties name="CustomPhysicalProperties">
 						<CustomPhysics>false</CustomPhysics>
 					</PhysicalProperties>
@@ -3297,7 +3307,7 @@
 					<bool name="CastShadow">true</bool>
 					<string name="CollisionGroup">Default</string>
 					<int name="CollisionGroupId">0</int>
-					<Color3uint8 name="Color3uint8">4284764230</Color3uint8>
+					<Color3uint8 name="Color3uint8">4284439640</Color3uint8>
 					<PhysicalProperties name="CustomPhysicalProperties">
 						<CustomPhysics>false</CustomPhysics>
 					</PhysicalProperties>
@@ -3399,7 +3409,7 @@
 					<bool name="CastShadow">true</bool>
 					<string name="CollisionGroup">Default</string>
 					<int name="CollisionGroupId">0</int>
-					<Color3uint8 name="Color3uint8">4284764230</Color3uint8>
+					<Color3uint8 name="Color3uint8">4284439640</Color3uint8>
 					<PhysicalProperties name="CustomPhysicalProperties">
 						<CustomPhysics>false</CustomPhysics>
 					</PhysicalProperties>
@@ -3501,7 +3511,7 @@
 					<bool name="CastShadow">true</bool>
 					<string name="CollisionGroup">Default</string>
 					<int name="CollisionGroupId">0</int>
-					<Color3uint8 name="Color3uint8">4284764230</Color3uint8>
+					<Color3uint8 name="Color3uint8">4284439640</Color3uint8>
 					<PhysicalProperties name="CustomPhysicalProperties">
 						<CustomPhysics>false</CustomPhysics>
 					</PhysicalProperties>
@@ -4383,7 +4393,7 @@ trigger.Touched:Connect(onTouched)
 					<bool name="CastShadow">true</bool>
 					<string name="CollisionGroup">Default</string>
 					<int name="CollisionGroupId">0</int>
-					<Color3uint8 name="Color3uint8">4282137660</Color3uint8>
+					<Color3uint8 name="Color3uint8">4294950530</Color3uint8>
 					<PhysicalProperties name="CustomPhysicalProperties">
 						<CustomPhysics>false</CustomPhysics>
 					</PhysicalProperties>
@@ -4452,12 +4462,12 @@ trigger.Touched:Connect(onTouched)
 				</Properties>
 				<Item class="PointLight" referent="RBX34">
 					<Properties>
-						<float name="Range">22</float>
-						<float name="Brightness">0.699999988</float>
+						<float name="Range">14</float>
+						<float name="Brightness">0.8</float>
 						<Color3 name="Color">
 							<R>1</R>
-							<G>0.745098054</G>
-							<B>0.509803951</B>
+							<G>0.768627450980392</G>
+							<B>0.549019607843137</B>
 						</Color3>
 						<bool name="Enabled">true</bool>
 						<bool name="Shadows">true</bool>
@@ -4507,7 +4517,7 @@ trigger.Touched:Connect(onTouched)
 					<bool name="CastShadow">true</bool>
 					<string name="CollisionGroup">Default</string>
 					<int name="CollisionGroupId">0</int>
-					<Color3uint8 name="Color3uint8">4282137660</Color3uint8>
+					<Color3uint8 name="Color3uint8">4294950530</Color3uint8>
 					<PhysicalProperties name="CustomPhysicalProperties">
 						<CustomPhysics>false</CustomPhysics>
 					</PhysicalProperties>
@@ -4576,12 +4586,12 @@ trigger.Touched:Connect(onTouched)
 				</Properties>
 				<Item class="PointLight" referent="RBX36">
 					<Properties>
-						<float name="Range">22</float>
-						<float name="Brightness">0.699999988</float>
+						<float name="Range">14</float>
+						<float name="Brightness">0.8</float>
 						<Color3 name="Color">
 							<R>1</R>
-							<G>0.745098054</G>
-							<B>0.509803951</B>
+							<G>0.768627450980392</G>
+							<B>0.549019607843137</B>
 						</Color3>
 						<bool name="Enabled">true</bool>
 						<bool name="Shadows">true</bool>
@@ -4596,7 +4606,20 @@ trigger.Touched:Connect(onTouched)
 						<UniqueId name="UniqueId">1966a0cf307b7c290b2818df00000402</UniqueId>
 					</Properties>
 				</Item>
-			</Item>
+			<Item class="Script" referent="RBX1D8D48079DA1413E9F5B7D77E3F38421"><Properties><string name="Name">Flicker</string><ProtectedString name="Source"><![CDATA[-- Script внутри лампы: мерцание
+local light = script.Parent:FindFirstChildOfClass("PointLight")
+if not light then return end
+
+local base = light.Brightness
+while true do
+	task.wait(math.random(3, 9))
+	for i = 1, math.random(3, 7) do
+		light.Brightness = base * math.random(0, 40) / 100
+		task.wait(math.random(3, 9) / 100)
+		light.Brightness = base
+		task.wait(math.random(3, 9) / 100)
+	end
+end]]></ProtectedString></Properties></Item></Item>
 			<Item class="Part" referent="RBX37">
 				<Properties>
 					<token name="shape">1</token>
@@ -4631,7 +4654,7 @@ trigger.Touched:Connect(onTouched)
 					<bool name="CastShadow">true</bool>
 					<string name="CollisionGroup">Default</string>
 					<int name="CollisionGroupId">0</int>
-					<Color3uint8 name="Color3uint8">4282137660</Color3uint8>
+					<Color3uint8 name="Color3uint8">4294950530</Color3uint8>
 					<PhysicalProperties name="CustomPhysicalProperties">
 						<CustomPhysics>false</CustomPhysics>
 					</PhysicalProperties>
@@ -4700,12 +4723,12 @@ trigger.Touched:Connect(onTouched)
 				</Properties>
 				<Item class="PointLight" referent="RBX38">
 					<Properties>
-						<float name="Range">22</float>
-						<float name="Brightness">0.699999988</float>
+						<float name="Range">14</float>
+						<float name="Brightness">0.8</float>
 						<Color3 name="Color">
 							<R>1</R>
-							<G>0.745098054</G>
-							<B>0.509803951</B>
+							<G>0.768627450980392</G>
+							<B>0.549019607843137</B>
 						</Color3>
 						<bool name="Enabled">true</bool>
 						<bool name="Shadows">true</bool>
@@ -4755,7 +4778,7 @@ trigger.Touched:Connect(onTouched)
 					<bool name="CastShadow">true</bool>
 					<string name="CollisionGroup">Default</string>
 					<int name="CollisionGroupId">0</int>
-					<Color3uint8 name="Color3uint8">4282137660</Color3uint8>
+					<Color3uint8 name="Color3uint8">4294950530</Color3uint8>
 					<PhysicalProperties name="CustomPhysicalProperties">
 						<CustomPhysics>false</CustomPhysics>
 					</PhysicalProperties>
@@ -4824,12 +4847,12 @@ trigger.Touched:Connect(onTouched)
 				</Properties>
 				<Item class="PointLight" referent="RBX40">
 					<Properties>
-						<float name="Range">22</float>
-						<float name="Brightness">0.699999988</float>
+						<float name="Range">14</float>
+						<float name="Brightness">0.8</float>
 						<Color3 name="Color">
 							<R>1</R>
-							<G>0.745098054</G>
-							<B>0.509803951</B>
+							<G>0.768627450980392</G>
+							<B>0.549019607843137</B>
 						</Color3>
 						<bool name="Enabled">true</bool>
 						<bool name="Shadows">true</bool>
@@ -5994,7 +6017,39 @@ prompt.Triggered:Connect(onTriggered)
 					</Properties>
 				</Item>
 			</Item>
-		</Item>
+		<Item class="Part" referent="RRBXDB371E62916F42A58D49F4A6CFC78F18"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4294909470</Color3uint8><CoordinateFrame name="CFrame"><X>24</X><Y>11.5</Y><Z>-22</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="Material">288</token><string name="Name">Lamp_Red_Kitchen</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>1</X><Y>0.3</Y><Z>1</Z></Vector3></Properties><Item class="PointLight" referent="RBX74C32D3CB204475FB6F22503D4AA1976"><Properties><float name="Brightness">0.6</float><Color3 name="Color"><R>1</R><G>0.156862745098039</G><B>0.156862745098039</B></Color3><string name="Name">PointLight</string><float name="Range">10</float><bool name="Shadows">true</bool></Properties></Item></Item><Item class="Part" referent="RRBXC39BE6C43519499B9A066313C9A31713"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4287395930</Color3uint8><CoordinateFrame name="CFrame"><X>-27</X><Y>1</Y><Z>22</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="Material">512</token><string name="Name">Prop_Boxes_1</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>2</X><Y>2</Y><Z>2</Z></Vector3></Properties></Item><Item class="Part" referent="RRBX17F1547782A24E9CBAA9B4E5AEF55922"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4287395930</Color3uint8><CoordinateFrame name="CFrame"><X>-26</X><Y>0.8</Y><Z>20.2</Z><R00>0.939692620785908</R00><R01>0</R01><R02>0.342020143325669</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0.342020143325669</R20><R21>0</R21><R22>0.939692620785908</R22></CoordinateFrame><token name="Material">512</token><string name="Name">Prop_Boxes_2</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>1.6</X><Y>1.6</Y><Z>1.6</Z></Vector3></Properties></Item><Item class="Part" referent="RRBXB79502B6D86448399A8D4D4017FAA100"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4287395930</Color3uint8><CoordinateFrame name="CFrame"><X>-28.4</X><Y>0.7</Y><Z>20.6</Z><R00>0.965925826289068</R00><R01>0</R01><R02>-0.258819045102521</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0.258819045102521</R20><R21>0</R21><R22>0.965925826289068</R22></CoordinateFrame><token name="Material">512</token><string name="Name">Prop_Boxes_3</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>1.4</X><Y>1.4</Y><Z>1.4</Z></Vector3></Properties></Item><Item class="Part" referent="RRBXF4C3A6EDCF8F4A59A89AB0BF68A6A708"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4280821800</Color3uint8><CoordinateFrame name="CFrame"><X>-20</X><Y>8</Y><Z>24.4</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="Material">1088</token><string name="Name">Prop_Clock</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>0.2</X><Y>2</Y><Z>2</Z></Vector3></Properties></Item><Item class="Part" referent="RRBXC19C98AD64E242538C80E5111A7E0F29"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4291351260</Color3uint8><CoordinateFrame name="CFrame"><X>-25</X><Y>4.5</Y><Z>24.4</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="Material">1568</token><string name="Name">Prop_Mirror</string><float name="Reflectance">0.3</float><float name="Transparency">0</float><Vector3 name="size"><X>4</X><Y>7</Y><Z>0.15</Z></Vector3></Properties></Item><Item class="Part" referent="RRBX0258844FBED54FC9AA7BBC4A1C93C6DF"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4284439640</Color3uint8><CoordinateFrame name="CFrame"><X>-14</X><Y>6</Y><Z>-19</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="Material">816</token><string name="Name">Wall_Trap_A</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>1</X><Y>12</Y><Z>12</Z></Vector3></Properties></Item><Item class="Part" referent="RRBX9E587AD5453841349DE51A1B5E6A781B"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4284762930</Color3uint8><CoordinateFrame name="CFrame"><X>-12</X><Y>5</Y><Z>-24.4</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="Material">528</token><string name="Name">Prop_FakeDoor</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>6</X><Y>10</Y><Z>0.6</Z></Vector3></Properties><Item class="Sound" referent="RBX7E52EA5F68A14ADABAF5E5A49B147BA8"><Properties><bool name="Looped">true</bool><string name="Name">Whisper</string><float name="PlaybackSpeed">0.9</float><float name="RollOffMaxDistance">12</float><float name="RollOffMinDistance">4</float><token name="RollOffMode">0</token><Content name="AudioContent"><uri></uri></Content><float name="Volume">0.35</float></Properties></Item></Item><Item class="Part" referent="RRBX2C614D86A8694346953FDC3223530B34"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4283448360</Color3uint8><CoordinateFrame name="CFrame"><X>18</X><Y>0.15</Y><Z>12</Z><R00>0.90630778703665</R00><R01>0</R01><R02>0.422618261740699</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0.422618261740699</R20><R21>0</R21><R22>0.90630778703665</R22></CoordinateFrame><token name="Material">512</token><string name="Name">Prop_Chair_Seat</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>2</X><Y>0.3</Y><Z>2</Z></Vector3></Properties></Item><Item class="Part" referent="RRBX6EDD72D2BF4144079EE415413EDF44CD"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4283448360</Color3uint8><CoordinateFrame name="CFrame"><X>18.4</X><Y>0.15</Y><Z>13.2</Z><R00>0.90630778703665</R00><R01>0</R01><R02>0.422618261740699</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0.422618261740699</R20><R21>0</R21><R22>0.90630778703665</R22></CoordinateFrame><token name="Material">512</token><string name="Name">Prop_Chair_Back</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>2</X><Y>0.3</Y><Z>0.3</Z></Vector3></Properties></Item><Item class="Part" referent="RRBX8FD1296E04D14338A99774E38D70674C"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4284108860</Color3uint8><CoordinateFrame name="CFrame"><X>22</X><Y>0.1</Y><Z>22</Z><R00>0.965925826289068</R00><R01>0</R01><R02>0.258819045102521</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0.258819045102521</R20><R21>0</R21><R22>0.965925826289068</R22></CoordinateFrame><token name="Material">512</token><string name="Name">Prop_Books_1</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>1.5</X><Y>0.2</Y><Z>1</Z></Vector3></Properties></Item><Item class="Part" referent="RRBX022B974DD6CD4B1387D7C03750CB52D9"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4284108860</Color3uint8><CoordinateFrame name="CFrame"><X>23</X><Y>0.1</Y><Z>21.4</Z><R00>0.90630778703665</R00><R01>0</R01><R02>-0.422618261740699</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0.422618261740699</R20><R21>0</R21><R22>0.90630778703665</R22></CoordinateFrame><token name="Material">512</token><string name="Name">Prop_Books_2</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>1.5</X><Y>0.2</Y><Z>1</Z></Vector3></Properties></Item><Item class="Part" referent="RRBX1717779FFDA84A1DAFF48DD60CE10596"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4284108860</Color3uint8><CoordinateFrame name="CFrame"><X>22.4</X><Y>0.3</Y><Z>22.2</Z><R00>0.996194698091746</R00><R01>0</R01><R02>0.0871557427476582</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0.0871557427476582</R20><R21>0</R21><R22>0.996194698091746</R22></CoordinateFrame><token name="Material">512</token><string name="Name">Prop_Books_3</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>1.5</X><Y>0.2</Y><Z>1</Z></Vector3></Properties></Item><Item class="Part" referent="RRBX04D80E74439C47FC947FAFB1A3426AF5"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4284110155</Color3uint8><CoordinateFrame name="CFrame"><X>4</X><Y>0.25</Y><Z>4</Z><R00>0.984807753012208</R00><R01>0</R01><R02>0.17364817766693</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0.17364817766693</R20><R21>0</R21><R22>0.984807753012208</R22></CoordinateFrame><token name="Material">256</token><string name="Name">Prop_Mattress</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>6</X><Y>0.5</Y><Z>3</Z></Vector3></Properties></Item><Item class="Part" referent="RRBXE967CAD725E244BA9E26ACC34B3B033E"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4291348670</Color3uint8><CoordinateFrame name="CFrame"><X>5</X><Y>0.05</Y><Z>-8</Z><R00>0.939692620785908</R00><R01>0</R01><R02>0.342020143325669</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0.342020143325669</R20><R21>0</R21><R22>0.939692620785908</R22></CoordinateFrame><token name="Material">256</token><string name="Name">Prop_Plates_1</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>0.9</X><Y>0.1</Y><Z>0.9</Z></Vector3></Properties></Item><Item class="Part" referent="RRBXE8F6E43523694887AD75DC07E22E772E"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4291348670</Color3uint8><CoordinateFrame name="CFrame"><X>6.2</X><Y>0.05</Y><Z>-9</Z><R00>0.766044443118978</R00><R01>0</R01><R02>-0.642787609686539</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0.642787609686539</R20><R21>0</R21><R22>0.766044443118978</R22></CoordinateFrame><token name="Material">256</token><string name="Name">Prop_Plates_2</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>0.9</X><Y>0.1</Y><Z>0.9</Z></Vector3></Properties></Item><Item class="Part" referent="RRBXE59721544917498F848E2103E800083C"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4291348670</Color3uint8><CoordinateFrame name="CFrame"><X>4.6</X><Y>0.05</Y><Z>-9.6</Z><R00>0.342020143325669</R00><R01>0</R01><R02>0.939692620785908</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0.939692620785908</R20><R21>0</R21><R22>0.342020143325669</R22></CoordinateFrame><token name="Material">256</token><string name="Name">Prop_Plates_3</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>0.9</X><Y>0.1</Y><Z>0.9</Z></Vector3></Properties></Item><Item class="Part" referent="RRBXD7B8FF3B183443BD9C7B6BFE124BBEE4"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4291348670</Color3uint8><CoordinateFrame name="CFrame"><X>7</X><Y>0.05</Y><Z>-7.4</Z><R00>0.984807753012208</R00><R01>0</R01><R02>0.17364817766693</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0.17364817766693</R20><R21>0</R21><R22>0.984807753012208</R22></CoordinateFrame><token name="Material">256</token><string name="Name">Prop_Plates_4</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>0.9</X><Y>0.1</Y><Z>0.9</Z></Vector3></Properties></Item><Item class="Part" referent="RRBX029E9410E4224A13826EC49825BCDB85"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4285422150</Color3uint8><CoordinateFrame name="CFrame"><X>3</X><Y>9.5</Y><Z>-2</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="Material">1040</token><string name="Name">Prop_Pipes_1</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>8</X><Y>0.6</Y><Z>0.6</Z></Vector3></Properties></Item><Item class="Part" referent="RRBX7CFB44755EB04C43B81D5EB423CBAF07"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4285422150</Color3uint8><CoordinateFrame name="CFrame"><X>3</X><Y>10.4</Y><Z>-3</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="Material">1040</token><string name="Name">Prop_Pipes_2</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>8</X><Y>0.5</Y><Z>0.5</Z></Vector3></Properties></Item><Item class="Part" referent="RRBX2F87DB5142AB40049F97F003EBB9652E"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><Color3uint8 name="Color3uint8">4280824375</Color3uint8><CoordinateFrame name="CFrame"><X>10</X><Y>0.03</Y><Z>-15</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="Material">1568</token><string name="Name">Prop_Puddle_1</string><float name="Reflectance">0.5</float><float name="Transparency">0.35</float><Vector3 name="size"><X>3</X><Y>0.05</Y><Z>3</Z></Vector3></Properties><Item class="Sound" referent="RBX9177944777C24F5186DBC1ACE7C1E84A"><Properties><bool name="Looped">false</bool><string name="Name">Water_Drip</string><float name="PlaybackSpeed">0.9</float><float name="RollOffMaxDistance">25</float><float name="RollOffMinDistance">4</float><token name="RollOffMode">0</token><Content name="AudioContent"><uri>rbxasset://sounds/impact_water.mp3</uri></Content><float name="Volume">0.6</float></Properties></Item><Item class="Script" referent="RBXCB130C7383FB499FAA4B9C98C4B342D6"><Properties><string name="Name">Drip</string><ProtectedString name="Source"><![CDATA[-- Script внутри Prop_Puddle_1: капли воды
+local drip = script.Parent:WaitForChild("Water_Drip")
+while true do
+	task.wait(math.random(3, 7))
+	drip.PlaybackSpeed = math.random(85, 115) / 100
+	drip:Play()
+end]]></ProtectedString></Properties></Item></Item><Item class="Part" referent="RRBX5BECE508EF0B4A6591F4023BFEB8FD42"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><Color3uint8 name="Color3uint8">4280824375</Color3uint8><CoordinateFrame name="CFrame"><X>12</X><Y>0.03</Y><Z>-18</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="Material">1568</token><string name="Name">Prop_Puddle_2</string><float name="Reflectance">0.5</float><float name="Transparency">0.35</float><Vector3 name="size"><X>2</X><Y>0.05</Y><Z>2</Z></Vector3></Properties></Item><Item class="Part" referent="RRBX4623413576A5499B82979CF66B3A4BEE"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4286080080</Color3uint8><CoordinateFrame name="CFrame"><X>-2</X><Y>0.5</Y><Z>-6</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="Material">256</token><string name="Name">Prop_ToyBear_Body</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>1</X><Y>1</Y><Z>1</Z></Vector3></Properties></Item><Item class="Part" referent="RRBX37DA418E2391499BB03B4017CCC07A34"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4286080080</Color3uint8><CoordinateFrame name="CFrame"><X>-2</X><Y>1.2</Y><Z>-6</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="Material">256</token><string name="Name">Prop_ToyBear_Head</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>0.5</X><Y>0.5</Y><Z>0.5</Z></Vector3></Properties></Item><Item class="Part" referent="RRBX1DFD25508E37466FBAFA0A8C5716A3F2"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4284433970</Color3uint8><CoordinateFrame name="CFrame"><X>26</X><Y>3</Y><Z>18</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="Material">528</token><string name="Name">Prop_Closet</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>2</X><Y>6</Y><Z>3</Z></Vector3></Properties><Item class="Sound" referent="RBX3008C853202C42FA97AFD1334C07B104"><Properties><bool name="Looped">false</bool><string name="Name">ScareSound</string><float name="PlaybackSpeed">0.7</float><float name="RollOffMaxDistance">120</float><float name="RollOffMinDistance">4</float><token name="RollOffMode">0</token><Content name="AudioContent"><uri>rbxasset://sounds/uuhhh.mp3</uri></Content><float name="Volume">0.8</float></Properties></Item></Item><Item class="Part" referent="RRBX1F1A572D7E3A40EF91E3A57B291063EF"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4284105005</Color3uint8><CoordinateFrame name="CFrame"><X>24.9</X><Y>2.8</Y><Z>18</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="Material">512</token><string name="Name">Prop_ClosetDoor</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>0.2</X><Y>5.6</Y><Z>2.8</Z></Vector3></Properties><Item class="ProximityPrompt" referent="RBXB3C04B5705B940C48CE5C95287572D7E"><Properties><string name="ActionText">Открыть</string><float name="HoldDuration">0.5</float><float name="MaxActivationDistance">8</float><string name="Name">ProximityPrompt</string><string name="ObjectText">Шкаф</string><bool name="RequiresLineOfSight">false</bool></Properties></Item><Item class="Script" referent="RBXD4F671387DC7417F9EC2E404EA5E2B61"><Properties><string name="Name">Closet</string><ProtectedString name="Source"><![CDATA[-- Script внутри Prop_ClosetDoor: дверца отъезжает и звучит скример
+local door = script.Parent
+local closet = door.Parent
+local prompt = door:FindFirstChildOfClass("ProximityPrompt")
+local sound = closet:FindFirstChild("ScareSound")
+
+if not prompt or not sound then return end
+
+prompt.Triggered:Connect(function(player)
+	prompt.Enabled = false
+	door.CFrame = door.CFrame * CFrame.new(0, 0, 2.6) -- дверца "уезжает" вбок
+	task.wait(0.3)                                    -- пауза: игрок заглядывает внутрь
+	sound:Play()
+end)]]></ProtectedString></Properties></Item></Item><Item class="Part" referent="RRBX3661F8686CFB41EE9C26CCB869B54AD2"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><Color3uint8 name="Color3uint8">4281479735</Color3uint8><CoordinateFrame name="CFrame"><X>-25</X><Y>4</Y><Z>21.5</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="Material">816</token><string name="Name">Scare_Mirror</string><float name="Reflectance">0</float><float name="Transparency">1</float><Vector3 name="size"><X>6</X><Y>8</Y><Z>2</Z></Vector3></Properties><Item class="Sound" referent="RBX7DC9A13AE241416080738F34E5FAA3FF"><Properties><bool name="Looped">false</bool><string name="Name">ScareSound</string><float name="PlaybackSpeed">1.3</float><float name="RollOffMaxDistance">120</float><float name="RollOffMinDistance">4</float><token name="RollOffMode">0</token><Content name="AudioContent"><uri>rbxasset://sounds/uuhhh.mp3</uri></Content><float name="Volume">1</float></Properties></Item><Item class="Script" referent="RBX75F92FD9DF3942BEB8AFC624B2866376"><Properties><string name="Name">MirrorScare</string><ProtectedString name="Source"><![CDATA[-- Script внутри Scare_Mirror: скример у зеркала (один раз)
+local trigger = script.Parent
+local sound = trigger:FindFirstChild("ScareSound")
+local Players = game:GetService("Players")
+local used = false
+
+trigger.Touched:Connect(function(hit)
+	if used then return end
+	local character = hit.Parent
+	if not character:FindFirstChildOfClass("Humanoid") then return end
+	if not Players:GetPlayerFromCharacter(character) then return end
+	used = true
+	if sound then sound:Play() end
+end)]]></ProtectedString></Properties></Item></Item><Item class="Part" referent="RRBX6EC8EE5BAA5A45E2BA31499B9A090581"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><Color3uint8 name="Color3uint8">4282136370</Color3uint8><CoordinateFrame name="CFrame"><X>-9.4</X><Y>7</Y><Z>-2</Z><R00>6.12303176911189E-17</R00><R01>0</R01><R02>-1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>1</R20><R21>0</R21><R22>6.12303176911189E-17</R22></CoordinateFrame><token name="Material">512</token><string name="Name">Sign_1</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>4</X><Y>1.6</Y><Z>0.1</Z></Vector3></Properties><Item class="SurfaceGui" referent="RBX68D93EF54A1244FAA0DD26317B97003A"><Properties><token name="Face">5</token><string name="Name">SignGui</string></Properties><Item class="TextLabel" referent="RBXD1EE92AA47C842AFA25334405AAE7464"><Properties><float name="BackgroundTransparency">1</float><string name="Name">Text</string><UDim2 name="Size"><XS>1</XS><XO>0</XO><YS>1</YS><YO>0</YO></UDim2><string name="Text">ОН ЗДЕСЬ</string><Color3 name="TextColor3"><R>0.588235294117647</R><G>0.0784313725490196</G><B>0.0784313725490196</B></Color3><bool name="TextScaled">true</bool></Properties></Item></Item></Item><Item class="Part" referent="RRBX5BFF5D89FA0B493DB64B57D304921F0F"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><Color3uint8 name="Color3uint8">4282136370</Color3uint8><CoordinateFrame name="CFrame"><X>6</X><Y>7</Y><Z>0.6</Z><R00>-1</R00><R01>0</R01><R02>1.22460635382238E-16</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1.22460635382238E-16</R20><R21>0</R21><R22>-1</R22></CoordinateFrame><token name="Material">512</token><string name="Name">Sign_2</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>4</X><Y>1.6</Y><Z>0.1</Z></Vector3></Properties><Item class="SurfaceGui" referent="RBX421A11CE0D704E708D8822F76EC107C5"><Properties><token name="Face">5</token><string name="Name">SignGui</string></Properties><Item class="TextLabel" referent="RBX026A97DF03E54BA1A30F65A29BA23F3C"><Properties><float name="BackgroundTransparency">1</float><string name="Name">Text</string><UDim2 name="Size"><XS>1</XS><XO>0</XO><YS>1</YS><YO>0</YO></UDim2><string name="Text">ВЫХОД ЕСТЬ</string><Color3 name="TextColor3"><R>0.588235294117647</R><G>0.0784313725490196</G><B>0.0784313725490196</B></Color3><bool name="TextScaled">true</bool></Properties></Item></Item></Item><Item class="Part" referent="RRBX42C8DCE0415A4F28A06EF304EECC262D"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><Color3uint8 name="Color3uint8">4282136370</Color3uint8><CoordinateFrame name="CFrame"><X>-12</X><Y>8</Y><Z>-24.05</Z><R00>-1</R00><R01>0</R01><R02>1.22460635382238E-16</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1.22460635382238E-16</R20><R21>0</R21><R22>-1</R22></CoordinateFrame><token name="Material">512</token><string name="Name">Sign_3</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>4</X><Y>1.6</Y><Z>0.1</Z></Vector3></Properties><Item class="SurfaceGui" referent="RBX0A0C5B31ED3848719991670F59C10F1D"><Properties><token name="Face">5</token><string name="Name">SignGui</string></Properties><Item class="TextLabel" referent="RBXFE2820406EBA4CB5AA97554115DE1C7B"><Properties><float name="BackgroundTransparency">1</float><string name="Name">Text</string><UDim2 name="Size"><XS>1</XS><XO>0</XO><YS>1</YS><YO>0</YO></UDim2><string name="Text">НЕ ОТКРЫВАЙ</string><Color3 name="TextColor3"><R>0.588235294117647</R><G>0.0784313725490196</G><B>0.0784313725490196</B></Color3><bool name="TextScaled">true</bool></Properties></Item></Item></Item></Item>
 		<Item class="Terrain" referent="RBX2CF33A0ACC064756B7732AF28815328A">
 			<Properties>
 				<token name="AcquisitionMethod">0</token>
@@ -6166,7 +6221,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 				<UniqueId name="UniqueId">1966a0cf307b7c290b2818df0000044d</UniqueId>
 			</Properties>
 		</Item>
-	<Item class="Folder" referent="RBX3D37A36F28CE49AEA26D4ECE7E670515"><Properties><string name="Name">Trees</string></Properties><Item class="Part" referent="RBXDBD56330D21E47E0A78DB940CCA9521C"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4283448360</Color3uint8><CoordinateFrame name="CFrame"><X>45</X><Y>5</Y><Z>35</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="Material">512</token><string name="Name">Tree1_Trunk</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>2</X><Y>10</Y><Z>2</Z></Vector3></Properties></Item><Item class="Part" referent="RBX347B0E07C4E84CA1AD3AF3718ED2E043"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4281158440</Color3uint8><CoordinateFrame name="CFrame"><X>45</X><Y>12</Y><Z>35</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="Material">1280</token><string name="Name">Tree1_Crown</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>10</X><Y>10</Y><Z>10</Z></Vector3></Properties></Item><Item class="Part" referent="RBXFB770EA45CEA41FFB9B97612CF7B80C5"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4283448360</Color3uint8><CoordinateFrame name="CFrame"><X>-45</X><Y>5</Y><Z>35</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="Material">512</token><string name="Name">Tree2_Trunk</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>2</X><Y>10</Y><Z>2</Z></Vector3></Properties></Item><Item class="Part" referent="RBX7A8153C365554CF3BB064730CBE6B054"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4281158440</Color3uint8><CoordinateFrame name="CFrame"><X>-45</X><Y>12</Y><Z>35</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="Material">1280</token><string name="Name">Tree2_Crown</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>10</X><Y>10</Y><Z>10</Z></Vector3></Properties></Item><Item class="Part" referent="RBXA527931B849B4E2BAD8182896FD170DB"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4283448360</Color3uint8><CoordinateFrame name="CFrame"><X>45</X><Y>5</Y><Z>-35</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="Material">512</token><string name="Name">Tree3_Trunk</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>2</X><Y>10</Y><Z>2</Z></Vector3></Properties></Item><Item class="Part" referent="RBX7BD839C677D5425C829EA768B146AB06"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4281158440</Color3uint8><CoordinateFrame name="CFrame"><X>45</X><Y>12</Y><Z>-35</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="Material">1280</token><string name="Name">Tree3_Crown</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>10</X><Y>10</Y><Z>10</Z></Vector3></Properties></Item><Item class="Part" referent="RBX423468683D61487BA326946AA74BCD15"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4283448360</Color3uint8><CoordinateFrame name="CFrame"><X>-45</X><Y>5</Y><Z>-35</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="Material">512</token><string name="Name">Tree4_Trunk</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>2</X><Y>10</Y><Z>2</Z></Vector3></Properties></Item><Item class="Part" referent="RBX30C01A94FC504CCCA0C1299A9C84CD35"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4281158440</Color3uint8><CoordinateFrame name="CFrame"><X>-45</X><Y>12</Y><Z>-35</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="Material">1280</token><string name="Name">Tree4_Crown</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>10</X><Y>10</Y><Z>10</Z></Vector3></Properties></Item><Item class="Part" referent="RBX08FD75B2BEBF4BB7AA7CFA925BB9E1AC"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4283448360</Color3uint8><CoordinateFrame name="CFrame"><X>0</X><Y>5</Y><Z>50</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="Material">512</token><string name="Name">Tree5_Trunk</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>2</X><Y>10</Y><Z>2</Z></Vector3></Properties></Item><Item class="Part" referent="RBX85B31017782A4913BA2A053664B385E7"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4281158440</Color3uint8><CoordinateFrame name="CFrame"><X>0</X><Y>12</Y><Z>50</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="Material">1280</token><string name="Name">Tree5_Crown</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>10</X><Y>10</Y><Z>10</Z></Vector3></Properties></Item><Item class="Part" referent="RBX29E5C37ED5094425A738FB2D57BB46CF"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4283448360</Color3uint8><CoordinateFrame name="CFrame"><X>0</X><Y>5</Y><Z>-50</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="Material">512</token><string name="Name">Tree6_Trunk</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>2</X><Y>10</Y><Z>2</Z></Vector3></Properties></Item><Item class="Part" referent="RBXC33C1FD464D74B81A8A9CE1F19B9ED0D"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4281158440</Color3uint8><CoordinateFrame name="CFrame"><X>0</X><Y>12</Y><Z>-50</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="Material">1280</token><string name="Name">Tree6_Crown</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>10</X><Y>10</Y><Z>10</Z></Vector3></Properties></Item></Item></Item>
+	<Item class="Folder" referent="RBX3D37A36F28CE49AEA26D4ECE7E670515"><Properties><string name="Name">Trees</string></Properties><Item class="Part" referent="RBXDBD56330D21E47E0A78DB940CCA9521C"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4282133790</Color3uint8><CoordinateFrame name="CFrame"><X>45</X><Y>5</Y><Z>35</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="Material">512</token><string name="Name">Tree1_Trunk</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>2</X><Y>10</Y><Z>2</Z></Vector3></Properties></Item><Item class="Part" referent="RBX347B0E07C4E84CA1AD3AF3718ED2E043"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4280168990</Color3uint8><CoordinateFrame name="CFrame"><X>45</X><Y>12</Y><Z>35</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="Material">1280</token><string name="Name">Tree1_Crown</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>10</X><Y>10</Y><Z>10</Z></Vector3></Properties></Item><Item class="Part" referent="RBXFB770EA45CEA41FFB9B97612CF7B80C5"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4282133790</Color3uint8><CoordinateFrame name="CFrame"><X>-45</X><Y>5</Y><Z>35</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="Material">512</token><string name="Name">Tree2_Trunk</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>2</X><Y>10</Y><Z>2</Z></Vector3></Properties></Item><Item class="Part" referent="RBX7A8153C365554CF3BB064730CBE6B054"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4280168990</Color3uint8><CoordinateFrame name="CFrame"><X>-45</X><Y>12</Y><Z>35</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="Material">1280</token><string name="Name">Tree2_Crown</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>10</X><Y>10</Y><Z>10</Z></Vector3></Properties></Item><Item class="Part" referent="RBXA527931B849B4E2BAD8182896FD170DB"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4282133790</Color3uint8><CoordinateFrame name="CFrame"><X>45</X><Y>5</Y><Z>-35</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="Material">512</token><string name="Name">Tree3_Trunk</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>2</X><Y>10</Y><Z>2</Z></Vector3></Properties></Item><Item class="Part" referent="RBX7BD839C677D5425C829EA768B146AB06"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4280168990</Color3uint8><CoordinateFrame name="CFrame"><X>45</X><Y>12</Y><Z>-35</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="Material">1280</token><string name="Name">Tree3_Crown</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>10</X><Y>10</Y><Z>10</Z></Vector3></Properties></Item><Item class="Part" referent="RBX423468683D61487BA326946AA74BCD15"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4282133790</Color3uint8><CoordinateFrame name="CFrame"><X>-45</X><Y>5</Y><Z>-35</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="Material">512</token><string name="Name">Tree4_Trunk</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>2</X><Y>10</Y><Z>2</Z></Vector3></Properties></Item><Item class="Part" referent="RBX30C01A94FC504CCCA0C1299A9C84CD35"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4280168990</Color3uint8><CoordinateFrame name="CFrame"><X>-45</X><Y>12</Y><Z>-35</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="Material">1280</token><string name="Name">Tree4_Crown</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>10</X><Y>10</Y><Z>10</Z></Vector3></Properties></Item><Item class="Part" referent="RBX08FD75B2BEBF4BB7AA7CFA925BB9E1AC"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4282133790</Color3uint8><CoordinateFrame name="CFrame"><X>0</X><Y>5</Y><Z>50</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="Material">512</token><string name="Name">Tree5_Trunk</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>2</X><Y>10</Y><Z>2</Z></Vector3></Properties></Item><Item class="Part" referent="RBX85B31017782A4913BA2A053664B385E7"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4280168990</Color3uint8><CoordinateFrame name="CFrame"><X>0</X><Y>12</Y><Z>50</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="Material">1280</token><string name="Name">Tree5_Crown</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>10</X><Y>10</Y><Z>10</Z></Vector3></Properties></Item><Item class="Part" referent="RBX29E5C37ED5094425A738FB2D57BB46CF"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4282133790</Color3uint8><CoordinateFrame name="CFrame"><X>0</X><Y>5</Y><Z>-50</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="Material">512</token><string name="Name">Tree6_Trunk</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>2</X><Y>10</Y><Z>2</Z></Vector3></Properties></Item><Item class="Part" referent="RBXC33C1FD464D74B81A8A9CE1F19B9ED0D"><Properties><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Color3uint8 name="Color3uint8">4280168990</Color3uint8><CoordinateFrame name="CFrame"><X>0</X><Y>12</Y><Z>-50</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="Material">1280</token><string name="Name">Tree6_Crown</string><float name="Reflectance">0</float><float name="Transparency">0</float><Vector3 name="size"><X>10</X><Y>10</Y><Z>10</Z></Vector3></Properties></Item></Item></Item>
 	<Item class="TimerService" referent="RBX4266614311714DAAA262A31898EF116F">
 		<Properties>
 			<BinaryString name="AttributesSerialize"></BinaryString>
@@ -6235,7 +6290,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">1966a0cf307b7c290b2818df0000036e</UniqueId>
 		</Properties>
-	</Item>
+	<Item class="Sound" referent="RBX23A64EF538744BC78C82DC53C64CCF4D"><Properties><bool name="Looped">true</bool><string name="Name">Ambient_Wind</string><float name="PlaybackSpeed">0.9</float><float name="RollOffMaxDistance">1000</float><float name="RollOffMinDistance">4</float><token name="RollOffMode">0</token><Content name="AudioContent"><uri></uri></Content><float name="Volume">0.25</float></Properties></Item></Item>
 	<Item class="VideoCaptureService" referent="RBXA6CF1166F18C4FB7887E9D3036EB49B8">
 		<Properties>
 			<BinaryString name="AttributesSerialize"></BinaryString>
@@ -7279,7 +7334,25 @@ end)
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">1966a0cf307b7c290b2818df000003c5</UniqueId>
 		</Properties>
-	</Item>
+	<Item class="Script" referent="RBX5886BD52B1F142509A3963D6F4D0B12D"><Properties><string name="Name">Ambient</string><ProtectedString name="Source"><![CDATA[-- ServerScriptService -> Script "Ambient": включает фоновые звуки
+local SoundService = game:GetService("SoundService")
+
+pcall(function()
+	SoundService.AmbientReverb = Enum.ReverbType.Cave  -- эхо помещения
+end)
+
+-- запускаем все зацикленные звуки, у которых задан SoundId
+for _, obj in ipairs(workspace:GetDescendants()) do
+	if obj:IsA("Sound") and obj.Looped and obj.SoundId ~= "" then
+		obj:Play()
+	end
+end
+
+local wind = SoundService:FindFirstChild("Ambient_Wind")
+if wind and wind.SoundId ~= "" then
+	wind.Looped = true
+	wind:Play()
+end]]></ProtectedString></Properties></Item></Item>
 	<Item class="ServerStorage" referent="RBXAC0921CB17C8478BAC4332C392831CBE">
 		<Properties>
 			<BinaryString name="AttributesSerialize"></BinaryString>
@@ -7338,11 +7411,11 @@ end)
 	<Item class="Lighting" referent="RBX1">
 		<Properties>
 			<Color3 name="Ambient">
-				<R>0.392156862745098</R>
-				<G>0.392156862745098</G>
-				<B>0.392156862745098</B>
+				<R>0.0980392156862745</R>
+				<G>0.0980392156862745</G>
+				<B>0.117647058823529</B>
 			</Color3>
-			<float name="Brightness">2</float>
+			<float name="Brightness">0.4</float>
 			<Color3 name="ColorShift_Bottom">
 				<R>0</R>
 				<G>0</G>
@@ -7353,31 +7426,31 @@ end)
 				<G>0</G>
 				<B>0</B>
 			</Color3>
-			<float name="EnvironmentDiffuseScale">1</float>
-			<float name="EnvironmentSpecularScale">1</float>
-			<float name="ExposureCompensation">0</float>
+			<float name="EnvironmentDiffuseScale">0.2</float>
+			<float name="EnvironmentSpecularScale">0.2</float>
+			<float name="ExposureCompensation">-0.2</float>
 			<token name="ExtendLightRangeTo120">0</token>
 			<Color3 name="FogColor">
-				<R>0.784313725490196</R>
-				<G>0.784313725490196</G>
-				<B>0.784313725490196</B>
+				<R>0.0470588235294118</R>
+				<G>0.0549019607843137</G>
+				<B>0.0705882352941176</B>
 			</Color3>
-			<float name="FogEnd">1000</float>
-			<float name="FogStart">100</float>
+			<float name="FogEnd">70</float>
+			<float name="FogStart">10</float>
 			<float name="GeographicLatitude">41.7332993</float>
 			<bool name="GlobalShadows">true</bool>
 			<token name="LightAttenuationMode">0</token>
 			<token name="LightingStyle">0</token>
 			<Color3 name="OutdoorAmbient">
-				<R>0.509803921568627</R>
-				<G>0.509803921568627</G>
-				<B>0.509803921568627</B>
+				<R>0.0588235294117647</R>
+				<G>0.0588235294117647</G>
+				<B>0.0784313725490196</B>
 			</Color3>
 			<bool name="Outlines">true</bool>
 			<bool name="PrioritizeLightingQuality">true</bool>
 			<float name="ShadowSoftness">0.5</float>
 			<token name="Technology">4</token>
-			<string name="TimeOfDay">14:00:00</string>
+			<string name="TimeOfDay">22:30:00</string>
 			<BinaryString name="AttributesSerialize"><![CDATA[AgAAACYAAABSQlhfTGlnaHRpbmdUZWNobm9sb2d5VW5pZmllZE1pZ3JhdGlvbgMBIAAAAFJC
 WF9PcmlnaW5hbFRlY2hub2xvZ3lPbkZpbGVMb2FkBAQAAAA=]]></BinaryString>
 			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
