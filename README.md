@@ -12,7 +12,7 @@
 | Параметр | Значение |
 |---|---|
 | Платформа | Roblox Studio (Luau) |
-| Версия | **0.2.0** (см. [CHANGELOG.md](CHANGELOG.md)) |
+| Версия | **0.3.0** (см. [CHANGELOG.md](CHANGELOG.md)) |
 | Файл места | `HorrorKeyGame.rbxlx` — XML-формат Roblox |
 | Доп. файлы | `README.txt` (краткая памятка рядом с файлом места), `.gitignore` |
 
@@ -78,7 +78,7 @@ Workspace.House (Folder)
 ├── KeyCrate        → ProximityPrompt «Взять ключ»     + Script
 ├── ScreamTrigger   → Sound «ScreamSound»              + Script
 ├── Nightstand_Hall / Nightstand_Living / Nightstand_Kitchen
-│   ├── Battery (Neon Part, зелёная)
+│   ├── Battery (UnionOperation — бесплатная модель, Metal, 1.9×0.7×0.7)
 │   ├── ProximityPrompt «Взять батарейку»
 │   └── Script
 ├── StartSpawn (SpawnLocation), StartPoint (точка телепорта)
@@ -129,6 +129,7 @@ ServerScriptService                              пустой: вся серве
 
 - **Звук скримера** — встроенный `rbxasset://sounds/uuhhh.mp3` (speed 0.6). Замена на Toolbox-звук: 4 шага в `README.txt`.
 - **Батарейка тратится и при полном заряде** (кап считается на клиенте) — так проще для базовой версии.
+- **Батарейка — тёмная металлическая модель** (в отличие от прежней Neon-детали не светится): в темноте её выдаёт подсказка «Взять батарейку».
 - **Фонарик локальный**: другие игроки его свет не видят.
 - **Скример одноразовый** — иначе коридор непроходим; как сделать кулдаун — комментарий в скрипте.
 - `Player.HasKey` живёт на игроке, поэтому сохраняется после респавна.

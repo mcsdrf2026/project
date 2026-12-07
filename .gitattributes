@@ -1,0 +1,9 @@
+# Файл места Roblox — не текстовый в смысле переносов строк: git не должен
+# нормализовать LF/CRLF внутри .rbxlx, иначе файл «шумит» в диффах.
+*.rbxlx  -text
+*.rbxl   -text
+*.rbxmx  -text
+*.rbxm   binary
+
+# Roblox Studio lock-файлы (дублирует .gitignore на случай смены настроек)
+*.lock   -text
