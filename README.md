@@ -12,7 +12,7 @@
 | Параметр | Значение |
 |---|---|
 | Платформа | Roblox Studio (Luau) |
-| Версия | **0.3.2** (см. [CHANGELOG.md](CHANGELOG.md)) |
+| Версия | **0.4.0** (см. [CHANGELOG.md](CHANGELOG.md)) |
 | Файл места | `HorrorKeyGame.rbxlx` — XML-формат Roblox |
 | Доп. файлы | `README.txt` (краткая памятка рядом с файлом места), `.gitignore` |
 
@@ -69,8 +69,9 @@ CHANGELOG.md          — все изменения по версиям, вкл�
 ### Дерево инстансов
 
 ```
-Lighting                 ClockTime=0, TimeOfDay=00:00:00, Brightness=0.5,
-                         Ambient=(0,0,0), OutdoorAmbient=(0,0,0), FogEnd=120, FogStart=0
+Lighting                 TimeOfDay=14:00:00, Brightness=2,
+                         Ambient=(100,100,100), OutdoorAmbient=(130,130,130),
+                         FogEnd=1000, FogStart=100, FogColor=(200,200,200)
 
 Workspace.House (Folder)
 ├── Ground, Floor, Ceiling, 15 × Wall_*      геометрия дома (Part, Concrete)
@@ -85,6 +86,7 @@ Workspace.House (Folder)
 ├── Lamp_Hall / Lamp_Corridor / Lamp_Living / Lamp_Kitchen → PointLight
 └── Sofa, KitchenCounter                     декор
 
+Workspace.Trees                           6 деревьев (ствол Wood + крона Grass) — фон
 ReplicatedStorage.GameEvents                     RemoteEvent (канал сообщений)
 StarterPlayer.StarterPlayerScripts
 ├── HudClient                                    LocalScript — сообщения, красная вспышка
@@ -109,7 +111,7 @@ ServerScriptService                              пустой: вся серве
 | Время работы фонарика | `FlashlightClient` → `CHARGE_MAX` / `DRAIN_PER_TICK` / `TICK_TIME` | 100 / **2** / 2 с → ~100 с |
 | Сила и угол света | `FlashlightClient` → `spot.Brightness` / `Range` / `Angle` | 3 / 45 / 60° |
 | Заряд от батарейки | `Nightstand_*` → `BATTERY_CHARGE` | **40 %** |
-| Атмосфера | `Lighting` | ClockTime 0, Brightness 0.5, FogEnd 120 |
+| Атмосфера | `Lighting` | TimeOfDay 14:00, Brightness 2, Ambient (100,100,100), FogEnd 1000 |
 | Дистанция подсказок | все `ProximityPrompt.MaxActivationDistance` | 8 studs |
 
 ## Чек-лист теста
